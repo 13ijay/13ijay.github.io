@@ -535,6 +535,15 @@
    text-transform: uppercase
   }
   
+  .pdf-tool-action {
+   margin-top: 20px
+  }
+  
+  .pdf-tool-action a[aria-disabled="true"] {
+   opacity: 1;
+   cursor: not-allowed
+  }
+  
   .timeline {
    display: grid;
    gap: 16px
@@ -966,146 +975,152 @@
    }
   }
   
-/* Traditional cultural programme notice */
-.culture-notice {
-  position: fixed;
-  inset: 0;
-  z-index: 60;
-  display: none;
-  place-items: center;
-  padding: 18px;
-  background: rgba(0, 0, 0, .68);
-  backdrop-filter: blur(5px);
-  -webkit-backdrop-filter: blur(5px);
-}
-
-.culture-notice.show {
-  display: grid;
-  animation: cultureFade .3s ease;
-}
-
-.culture-box {
-  width: min(440px, 100%);
-  max-height: 88vh;
-  overflow-y: auto;
-  padding: clamp(23px, 5vw, 34px);
-  background: var(--bg);
-  color: var(--ink);
-  border: 2px solid var(--line);
-  border-radius: 22px;
-  box-shadow: var(--sh);
-  animation: culturePop .35s ease;
-}
-
-.culture-top {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 10px;
-}
-
-.culture-symbol {
-  width: 46px;
-  height: 46px;
-  display: grid;
-  place-items: center;
-  border: 2px solid var(--line);
-  border-radius: 14px;
-  background: var(--pop);
-  color: #1c1b17;
-  font-size: 23px;
-}
-
-.culture-box h2 {
-  margin: 22px 0 10px;
-  font: 800 clamp(27px, 6vw, 36px)/1.08 var(--display);
-  letter-spacing: -.035em;
-}
-
-.culture-box h2 span {
-  color: var(--accent);
-}
-
-.culture-box p {
-  color: var(--muted);
-  font-size: 14px;
-  line-height: 1.7;
-  margin: 0;
-}
-
-.culture-details {
-  margin-top: 20px;
-  padding: 15px;
-  border: 2px solid var(--line);
-  border-radius: 15px;
-  background: var(--card2);
-}
-
-.culture-details strong {
-  display: block;
-  font: 700 16px/1.4 var(--display);
-  color: var(--ink);
-}
-
-.culture-details small {
-  display: block;
-  margin-top: 7px;
-  font: 500 10px var(--mono);
-  color: var(--muted);
-  letter-spacing: .04em;
-  text-transform: uppercase;
-}
-
-.culture-actions {
-  display: flex;
-  gap: 12px;
-  margin-top: 24px;
-}
-
-.culture-actions .btn {
-  flex: 1;
-  justify-content: center;
-}
-
-.culture-later {
-  background: var(--card);
-  color: var(--ink);
-}
-
-@keyframes cultureFade {
-  from { opacity: 0; }
-  to { opacity: 1; }
-}
-
-@keyframes culturePop {
-  from {
+  /* Traditional cultural programme notice */
+  .culture-notice {
+   position: fixed;
+   inset: 0;
+   z-index: 60;
+   display: none;
+   place-items: center;
+   padding: 18px;
+   background: rgba(0, 0, 0, .68);
+   backdrop-filter: blur(5px);
+   -webkit-backdrop-filter: blur(5px);
+  }
+  
+  .culture-notice.show {
+   display: grid;
+   animation: cultureFade .3s ease;
+  }
+  
+  .culture-box {
+   width: min(440px, 100%);
+   max-height: 88vh;
+   overflow-y: auto;
+   padding: clamp(23px, 5vw, 34px);
+   background: var(--bg);
+   color: var(--ink);
+   border: 2px solid var(--line);
+   border-radius: 22px;
+   box-shadow: var(--sh);
+   animation: culturePop .35s ease;
+  }
+  
+  .culture-top {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   gap: 10px;
+  }
+  
+  .culture-symbol {
+   width: 46px;
+   height: 46px;
+   display: grid;
+   place-items: center;
+   border: 2px solid var(--line);
+   border-radius: 14px;
+   background: var(--pop);
+   color: #1c1b17;
+   font-size: 23px;
+  }
+  
+  .culture-box h2 {
+   margin: 22px 0 10px;
+   font: 800 clamp(27px, 6vw, 36px)/1.08 var(--display);
+   letter-spacing: -.035em;
+  }
+  
+  .culture-box h2 span {
+   color: var(--accent);
+  }
+  
+  .culture-box p {
+   color: var(--muted);
+   font-size: 14px;
+   line-height: 1.7;
+   margin: 0;
+  }
+  
+  .culture-details {
+   margin-top: 20px;
+   padding: 15px;
+   border: 2px solid var(--line);
+   border-radius: 15px;
+   background: var(--card2);
+  }
+  
+  .culture-details strong {
+   display: block;
+   font: 700 16px/1.4 var(--display);
+   color: var(--ink);
+  }
+  
+  .culture-details small {
+   display: block;
+   margin-top: 7px;
+   font: 500 10px var(--mono);
+   color: var(--muted);
+   letter-spacing: .04em;
+   text-transform: uppercase;
+  }
+  
+  .culture-actions {
+   display: flex;
+   gap: 12px;
+   margin-top: 24px;
+  }
+  
+  .culture-actions .btn {
+   flex: 1;
+   justify-content: center;
+  }
+  
+  .culture-later {
+   background: var(--card);
+   color: var(--ink);
+  }
+  
+  @keyframes cultureFade {
+   from {
+    opacity: 0;
+   }
+   
+   to {
+    opacity: 1;
+   }
+  }
+  
+  @keyframes culturePop {
+   from {
     opacity: 0;
     transform: translateY(18px) scale(.96);
-  }
-  to {
+   }
+   
+   to {
     opacity: 1;
     transform: translateY(0) scale(1);
+   }
   }
-}
-
-@media(max-width: 400px) {
-  .culture-actions {
+  
+  @media(max-width: 400px) {
+   .culture-actions {
     gap: 9px;
-  }
-
-  .culture-actions .btn {
+   }
+   
+   .culture-actions .btn {
     padding: 11px 12px;
     font-size: 13px;
+   }
   }
-}
-
-@media(prefers-reduced-motion: reduce) {
-  .culture-notice.show,
-  .culture-box {
+  
+  @media(prefers-reduced-motion: reduce) {
+   
+   .culture-notice.show,
+   .culture-box {
     animation: none;
+   }
   }
-}
-
  </style>
 </head>
 
@@ -1168,13 +1183,13 @@
        <a class="btn" href="#social">Find me online</a>
       </div>
       <div class="hero-socials" aria-label="Social links">
-       <a href="https://www.instagram.com/_bhak__bsdk?exln=d2xmdTNnem91MGhq" aria-label="Instagram"><svg class="i">
+       <a href="https://www.instagram.com/bhak_bsdk/" aria-label="Instagram"><svg class="i">
          <use href="#i-instagram" />
         </svg></a>
        <a href="https://t.me/Marang_da" aria-label="Telegram"><svg class="i">
          <use href="#i-telegram" />
         </svg></a>
-       <a href="https://github.com/L4-L4mbU" aria-label="GitHub"><svg class="i">
+       <a href="https://github.com/13ijay" aria-label="GitHub"><svg class="i">
          <use href="#i-github" />
         </svg></a>
        <a href="#" aria-label="YouTube"><svg class="i">
@@ -1184,18 +1199,12 @@
      </div>
      <div class="portrait-wrap">
       <div class="portrait">
-       <div class="portrait-inner" id="portraitPlaceholder"
-     style="display:none;">
-    <div class="initials">MB.</div>
-    <div class="portrait-hint">YOUR PORTRAIT GOES HERE</div>
-</div>
-
-<img
-    id="profileImage"
-    src="https://raw.githubusercontent.com/13ijay/13ijay.github.io/refs/heads/main/bijay.jpg"
-    alt="Portrait of Marang Babu"
-    style="display:block;"
->
+       <div class="portrait-inner" id="portraitPlaceholder" style="display:none;">
+        <div class="initials">MB.</div>
+        <div class="portrait-hint">YOUR PORTRAIT GOES HERE</div>
+       </div>
+       
+       <img id="profileImage" src="https://raw.githubusercontent.com/13ijay/13ijay.github.io/refs/heads/main/bijay.jpg" alt="Portrait of Marang Babu" style="display:block;">
       </div>
       
      </div>
@@ -1219,8 +1228,9 @@
       <p>“I want to understand what happens beneath the surface.”</p>
      </aside>
      <div class="about-copy">
-      <p>I'm <strong>Marang Babu</strong> — an undergraduate Physics student with a strong curiosity about technology and the systems that make it work.</p>
-      <p>I enjoy going beyond the surface: exploring Android internals, experimenting with custom kernels, working in command-line environments, and learning how software communicates with hardware.</p>
+      <p>I'm <strong>Marang Babu</strong> — an undergraduate Physics student from Odisha, India, with a strong curiosity about technology and the systems that make it work.</p>
+      <p>I enjoy going beyond the surface: exploring Android internals, custom kernels and root environments, Linux and Termux, and application analysis with <strong>Frida</strong>. I also build small web tools and experiment with Firebase, Python, JavaScript and ESP32 hardware.</p>
+      <p>Recently, I've been developing a local <strong>Frida Lab</strong> workflow using a Python/Flask backend and a mobile-friendly web interface. It helps me manage target processes and run Java or native hooks while studying application behaviour and network activity in test environments where I have permission.</p>
       <p>My approach is hands-on. I learn by reading, testing, troubleshooting, documenting, and trying again. Not every experiment works the first time — and that is part of the process.</p>
       <p>This website is my evolving record: a place for projects, technical notes, personal reflections, and the things I discover along the way.</p>
       <div class="facts">
@@ -1264,7 +1274,7 @@
      <article class="card interest"><span class="num">04 / Analysis</span>
       <div>
        <h3>Reverse engineering</h3>
-       <p>Understanding application structure, debugging and internals.</p>
+       <p>Frida, Java and native instrumentation, debugging and application internals.</p>
       </div>
      </article>
      <article class="card interest"><span class="num">05 / Build</span>
@@ -1323,6 +1333,32 @@
       <p>Exploring custom kernels, boot images, root frameworks and the Android boot environment.</p>
       <div class="tags"><span class="tag">Android</span><span class="tag">Kernel</span><span class="tag">Linux</span></div>
      </article>
+     <article class="card project">
+      <div class="ptop"><span>Project / 007</span><span>Personal tooling · Ongoing</span></div>
+      <h3>Frida Lab</h3>
+      <p>A local, phone-friendly workspace for managing Frida sessions, selecting Android processes and running Java or native instrumentation scripts. Built for learning, debugging and observing behaviour in apps I am authorised to test.</p>
+      <div class="tags"><span class="tag">Frida 17.30.1</span><span class="tag">Python</span><span class="tag">Flask</span><span class="tag">JavaScript</span><span class="tag">Android</span></div>
+       <div class="pdf-tool-action"><a class="btn primary" href="https://bijayff.github.io/Murmu_pdf/" data-pdf-tool-link aria-disabled="true" title="PDF tool link will be added later">See Demo ↗</a></div>
+     </article>
+     <article class="card project">
+      <div class="ptop"><span>Project / 008</span><span>In development</span></div>
+      <h3>UPDATE.SYS</h3>
+      <p>A Firebase Realtime Database-based update management dashboard concept for maintaining app-specific version details and update messages.</p>
+      <div class="tags"><span class="tag">Firebase</span><span class="tag">Realtime DB</span><span class="tag">JavaScript</span><span class="tag">JSON</span></div>
+     </article>
+     <article class="card project">
+      <div class="ptop"><span>Project / 009</span><span>Concept / Exploration</span></div>
+      <h3>PDF Master</h3>
+      <p>An offline-first mobile toolkit concept for everyday PDF and document tasks, designed around a lightweight web interface.</p>
+      <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Offline-first</span></div>
+      <div class="pdf-tool-action"><a class="btn primary" href="https://bijayff.github.io/Murmu_pdf/" data-pdf-tool-link aria-disabled="true" title="PDF tool link will be added later">Open my PDF Tools ↗</a></div>
+     </article>
+     <article class="card project">
+      <div class="ptop"><span>Project / 010</span><span>Project concept</span></div>
+      <h3>BM 4V4 ARENA</h3>
+      <p>A tournament platform concept for Free Fire custom matches, including team registration, match structures and event management.</p>
+      <div class="tags"><span class="tag">Firebase</span><span class="tag">Web app</span><span class="tag">Tournament tools</span></div>
+     </article>
     </div>
    </div>
   </section>
@@ -1346,7 +1382,7 @@
      <div class="card event"><time>Ongoing</time>
       <div>
        <h3>Exploring systems and software</h3>
-       <p>Learning through Android customization, Linux tools, web projects and embedded development.</p>
+       <p>Learning through Android customization, Frida-based application analysis, Linux tools, web projects and embedded development.</p>
       </div>
      </div>
      <div class="card event"><time>Next chapter</time>
@@ -1369,7 +1405,7 @@
      <p>Short-form writing about what I'm learning, what I build, and what the process teaches me.</p>
     </div>
     <div class="filters" id="filters">
-     <button class="filter active" data-filter="all">All notes</button><button class="filter" data-filter="android">Android</button><button class="filter" data-filter="linux">Linux</button><button class="filter" data-filter="hardware">Hardware</button><button class="filter" data-filter="mindset">Mindset</button>
+     <button class="filter active" data-filter="all">All notes</button><button class="filter" data-filter="android">Android</button><button class="filter" data-filter="linux">Linux</button><button class="filter" data-filter="hardware">Hardware</button><button class="filter" data-filter="frida">Frida</button><button class="filter" data-filter="mindset">Mindset</button>
     </div>
     <div class="blog-grid" id="blogGrid"></div>
    </div>
@@ -1387,13 +1423,14 @@
      <div class="focus-main">
       <div class="mono">Current chapter</div>
       <h3>Learning through building.</h3>
-      <p>Strengthening my foundations while exploring Android systems, command-line tools, embedded development and software engineering concepts.</p>
+      <p>Strengthening my foundations while building a local Frida workspace and exploring Android systems, command-line tools, embedded development and software engineering concepts.</p>
      </div>
      <div class="focus-list">
       <div class="fi"><span>ESP32 &amp; embedded development</span><span>Exploring</span></div>
       <div class="fi"><span>Linux / Termux workflows</span><span>Practising</span></div>
-      <div class="fi"><span>Android internals</span><span>Exploring</span></div>
-      <div class="fi"><span>Web development</span><span>Building</span></div>
+      <div class="fi"><span>Android internals &amp; Frida</span><span>Testing</span></div>
+      <div class="fi"><span>Python / Flask tooling</span><span>Building</span></div>
+      <div class="fi"><span>Web development &amp; Firebase</span><span>Building</span></div>
      </div>
     </div>
    </div>
@@ -1409,16 +1446,16 @@
      <p>Updates, experiments and conversations happen across these places. Say hello anywhere.</p>
     </div>
     <div class="social-grid">
-     <a class="card social" href="https://www.instagram.com/_bhak__bsdk" target="_blank" rel="noopener" style="--c:#ff8fb1"><span class="ico"><svg class="i">
+     <a class="card social" href="https://www.instagram.com/bhak_bsdk/" target="_blank" rel="noopener" style="--c:#ff8fb1"><span class="ico"><svg class="i">
         <use href="#i-instagram" />
        </svg></span>
       <div><b>
         <font color="#ff8fb1">Instagram</font>
-       </b><span>@bhak_bsdk__</span></div><svg class="i go">
+       </b><span>@bhak_bsdk</span></div><svg class="i go">
        <use href="#i-arrow" />
       </svg>
      </a>
-     <a class="card social" href="https://t me/Marang_da" target="_blank" rel="noopener" style="--c:#7cc7ff"><span class="ico"><svg class="i">
+     <a class="card social" href="https://t.me/Marang_da" target="_blank" rel="noopener" style="--c:#7cc7ff"><span class="ico"><svg class="i">
         <use href="#i-telegram" />
        </svg></span>
       <div><b>
@@ -1427,10 +1464,12 @@
        <use href="#i-arrow" />
       </svg>
      </a>
-     <a class="card social" href="https://github.com/L4-L4mbU" target="_blank" rel="noopener" style="--c:#c9c3b4"><span class="ico"><svg class="i">
+     <a class="card social" href="https://github.com/13ijay" target="_blank" rel="noopener" style="--c:#c9c3b4"><span class="ico"><svg class="i">
         <use href="#i-github" />
        </svg></span>
-      <div><b><font color="#0088ff">Github</font></b><span>@L4-L4mbU</span></div><svg class="i go">
+      <div><b>
+        <font color="#0088ff">Github</font>
+       </b><span>@13ijay</span></div><svg class="i go">
        <use href="#i-arrow" />
       </svg>
      </a>
@@ -1465,7 +1504,7 @@
      <div class="mono">08 / Open to good conversations</div>
      <h2>Have an idea?<br>Let's connect.</h2>
      <p>I'm always interested in learning, thoughtful collaboration, and conversations about technology, systems and things worth building.</p>
-     <div class="actions"><a class="btn" href="mailto: marangmurmu610@gmail.com?subject=Hello%20Marang"><svg class="i">
+     <div class="actions"><a class="btn" href="mailto:marangmurmu610@gmail.com?subject=Hello%20Marang"><svg class="i">
         <use href="#i-mail" />
        </svg>Email me</a><a class="btn" href="#home">Back to top ↑</a></div>
     </div>
@@ -1474,15 +1513,15 @@
  </main>
  
  <footer class="wrap footer">
-  <p>© <span id="year"></span> Marang Babu · Built with curiosity & ChatGpt</p>
+  <p>© <span id="year"></span> Marang Babu · Built with curiosity &amp; ChatGPT</p>
   <div class="fs">
-   <a href="#" aria-label="Instagram"><svg class="i">
+   <a href="https://www.instagram.com/bhak_bsdk/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="i">
      <use href="#i-instagram" />
     </svg></a>
-   <a href="#" aria-label="Telegram"><svg class="i">
+   <a href="https://t.me/Marang_da" target="_blank" rel="noopener" aria-label="Telegram"><svg class="i">
      <use href="#i-telegram" />
     </svg></a>
-   <a href="#" aria-label="GitHub"><svg class="i">
+   <a href="https://github.com/13ijay" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i">
      <use href="#i-github" />
     </svg></a>
    <a href="#" aria-label="YouTube"><svg class="i">
@@ -1500,128 +1539,136 @@
   </div>
  </div>
  
-<!-- Traditional Cultural Programme Notice -->
-<div class="culture-notice" id="cultureNotice"
-     role="dialog"
-     aria-modal="true"
-     aria-labelledby="cultureTitle">
-
+ <!-- Traditional Cultural Programme Notice -->
+ <div class="culture-notice" id="cultureNotice" role="dialog" aria-modal="true" aria-labelledby="cultureTitle">
+  
   <div class="culture-box">
-
-    <div class="culture-top">
-      <span class="mono">SPECIAL ANNOUNCEMENT</span>
-      <div class="culture-symbol">✦</div>
-    </div>
-
-    <h2 id="cultureTitle">
-      A celebration of our
-      <span>tradition & culture.</span>
-    </h2>
-
-    <p>
-      You are warmly invited to join our traditional
-      Santali cultural programme. Come and celebrate
-      our heritage, traditions, music and togetherness.
-    </p>
-
-    <div class="culture-details">
-      <strong>MONE SERMA PURAW MEROM DOSON, 2026</strong>
-      <small>25–26 December 2026</small>
-      <small>Organised by ASRA CLUB, KASIA</small>
-      <small>KASIA · ODISHA</small>
-    </div>
-
-    <div class="culture-actions">
-      <button class="btn culture-later" id="cultureLater">
-        Later
-      </button>
-
-      <button class="btn primary" id="cultureVisit">
-        Visit →
-      </button>
-    </div>
-
+   
+   <div class="culture-top">
+    <span class="mono">SPECIAL ANNOUNCEMENT</span>
+    <div class="culture-symbol">✦</div>
+   </div>
+   
+   <h2 id="cultureTitle">
+    A celebration of our
+    <span>tradition & culture.</span>
+   </h2>
+   
+   <p>
+    You are warmly invited to join our traditional
+    Santali cultural programme. Come and celebrate
+    our heritage, traditions, music and togetherness.
+   </p>
+   
+   <div class="culture-details">
+    <strong>MONE SERMA PURAW MEROM DOSON, 2026</strong>
+    <small>25–26 December 2026</small>
+    <small>Organised by ASRA CLUB, KASIA</small>
+    <small>KASIA · ODISHA</small>
+   </div>
+   
+   <div class="culture-actions">
+    <button class="btn culture-later" id="cultureLater">
+     Later
+    </button>
+    
+    <button class="btn primary" id="cultureVisit">
+     Visit →
+    </button>
+   </div>
+   
   </div>
-</div>
-
+ </div>
+ 
  <audio id="bgMusic" loop preload="auto">
-    <source src="music.mp3" type="audio/mpeg">
+  <source src="music.mp3" type="audio/mpeg">
  </audio>
  
  <script>
- 
-// ===== CULTURAL PROGRAMME NOTICE =====
-
-const DOSON_URL = "https://13ijay.github.io/Doson/";
-
-const cultureNotice = document.getElementById("cultureNotice");
-const cultureLater = document.getElementById("cultureLater");
-const cultureVisit = document.getElementById("cultureVisit");
-
-// Show notice when the page loads
-window.addEventListener("load", () => {
-  setTimeout(() => {
+  // ===== CULTURAL PROGRAMME NOTICE =====
+  
+  const DOSON_URL = "https://13ijay.github.io/Doson/";
+  
+  const cultureNotice = document.getElementById("cultureNotice");
+  const cultureLater = document.getElementById("cultureLater");
+  const cultureVisit = document.getElementById("cultureVisit");
+  
+  // Show notice when the page loads
+  window.addEventListener("load", () => {
+   setTimeout(() => {
     cultureNotice.classList.add("show");
-  }, 700);
-});
-
-// Later button: close notice
-cultureLater.addEventListener("click", () => {
-  cultureNotice.classList.remove("show");
-});
-
-// Visit button: open hosted Doson page
-cultureVisit.addEventListener("click", () => {
-  if (!DOSON_URL.trim()) {
+   }, 700);
+  });
+  
+  // Later button: close notice
+  cultureLater.addEventListener("click", () => {
+   cultureNotice.classList.remove("show");
+  });
+  
+  // Visit button: open hosted Doson page
+  cultureVisit.addEventListener("click", () => {
+   if (!DOSON_URL.trim()) {
     alert("Please add your hosted doson.html URL first.");
     return;
-  }
-
-  window.location.href = DOSON_URL;
-});
-
-// Close when tapping outside the dialog
-cultureNotice.addEventListener("click", (event) => {
-  if (event.target === cultureNotice) {
+   }
+   
+   window.location.href = DOSON_URL;
+  });
+  
+  // Close when tapping outside the dialog
+  cultureNotice.addEventListener("click", (event) => {
+   if (event.target === cultureNotice) {
     cultureNotice.classList.remove("show");
-  }
-});
-
-// Close with Escape key
-document.addEventListener("keydown", (event) => {
-  if (
+   }
+  });
+  
+  // Close with Escape key
+  document.addEventListener("keydown", (event) => {
+   if (
     event.key === "Escape" &&
     cultureNotice.classList.contains("show")
-  ) {
+   ) {
     cultureNotice.classList.remove("show");
+   }
+  });
+  
+  const bgMusic = document.getElementById("bgMusic");
+  
+  function startMusic() {
+   bgMusic.play().then(() => {
+    document.removeEventListener("pointerdown", startMusic);
+   }).catch(() => {});
   }
-});
-
-  const bgMusic=document.getElementById("bgMusic");
-function startMusic(){
-    bgMusic.play().then(()=>{
-        document.removeEventListener("pointerdown",startMusic);
-    }).catch(()=>{});
-}
-document.addEventListener("pointerdown",startMusic);
+  document.addEventListener("pointerdown", startMusic);
   (() => {
    const root = document.documentElement,
     $ = id => document.getElementById(id);
+   // Keep the PDF tools button visible until its destination URL is added.
+   document.querySelectorAll('[data-pdf-tool-link]').forEach(link => {
+    link.addEventListener('click', event => {
+     if (!link.getAttribute('href') || link.getAttribute('href') === '#') {
+      event.preventDefault();
+     }
+    });
+   });
+   
    const themeBtn = $('themeToggle');
    let saved = null;
    try { saved = localStorage.getItem('marang-theme') } catch (e) {}
-   root.dataset.theme = (saved === 'dark' || saved === 'light')
-    ? saved
-    : (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+   root.dataset.theme = (saved === 'dark' || saved === 'light') ?
+    saved :
+    (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
    const icon = () => { themeBtn.textContent = root.dataset.theme === 'dark' ? '☼' : '☾' };
    icon();
    themeBtn.onclick = () => { root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark'; try { localStorage.setItem('marang-theme', root.dataset.theme) } catch (e) {} icon() };
    
    const menu = $('menuToggle'),
     nav = $('navlinks');
-   const setMenu = o => { nav.classList.toggle('open', o);
+   const setMenu = o => {
+    nav.classList.toggle('open', o);
     menu.setAttribute('aria-expanded', String(o));
-    menu.textContent = o ? '✕' : '☰' };
+    menu.textContent = o ? '✕' : '☰'
+   };
    menu.onclick = () => setMenu(!nav.classList.contains('open'));
    nav.querySelectorAll('a').forEach(a => a.onclick = () => setMenu(false));
    $('year').textContent = new Date().getFullYear();
@@ -1652,6 +1699,7 @@ document.addEventListener("pointerdown",startMusic);
     ['android', 'Android', 'Learning by exploring Android internals', 'Why curiosity about the layers beneath an interface can turn everyday phone use into a learning journey.', 'Android becomes much more interesting when you look beyond the launcher and apps. Exploring system settings, boot concepts, kernels and permissions has taught me to ask better questions. The important lesson is to understand each change, keep reliable backups, and avoid treating experimentation as a race.'],
     ['linux', 'Linux & CLI', 'A terminal that feels like my own', 'Customizing a command-line environment as a small exercise in usability, identity and workflow.', 'A terminal is more than a place to type commands. A clear prompt, useful aliases and a readable color scheme can make a mobile command-line environment easier to navigate. I like small customizations that improve clarity without getting in the way of the work.'],
     ['hardware', 'Hardware', 'First steps into embedded development', 'Moving from software on a screen to experimenting with a board, firmware and physical hardware.', 'Embedded development brings software closer to the physical world. An ESP32 is a useful way to begin learning about microcontrollers, serial communication, build tools and firmware structure. Each error message is a clue about a layer I still need to understand.'],
+    ['frida', 'Frida & App Analysis', 'Learning to observe app behaviour with Frida', 'Building a local workflow to understand application behaviour through authorised instrumentation.', 'Frida lets me inspect application behaviour while learning how Java and native components work together. In my Frida Lab project, I use a local Python/Flask interface to manage sessions and run small JavaScript hooks. My focus is learning, debugging and observing traffic or method behaviour in apps and test environments where I have permission.'],
     ['mindset', 'Mindset', 'Building with the tools I have', 'How working within constraints can make learning more deliberate and resourceful.', 'Constraints change the way a project is approached. Working from a phone encourages careful planning, lightweight tools and patience. It doesn\'t replace every desktop workflow, but it can still be a practical environment for learning, prototyping and documenting ideas.'],
     ['android', 'Android', 'What an experiment teaches you', 'Documenting the changes, observations and lessons matters just as much as the final result.', 'A useful experiment has a question, a controlled change and a record of what happened. When something works, documentation helps explain why. When it doesn\'t, notes make it easier to learn from the result rather than repeat the same guess.'],
     ['mindset', 'Mindset', 'Still learning. Still becoming.', 'A reminder that a portfolio can document progress rather than pretend the journey is complete.', 'I don\'t want this website to present a finished version of me. I want it to show progress honestly: what I know, what I\'m learning, what I tried and what I want to explore next. Growth is easier to see when the process is documented.']
@@ -1666,11 +1714,13 @@ document.addEventListener("pointerdown",startMusic);
     a.querySelector('.pmeta span').textContent = p[1];
     a.querySelector('h3').textContent = p[2];
     a.querySelector('p').textContent = p[3];
-    a.querySelector('a').onclick = e => { e.preventDefault();
+    a.querySelector('a').onclick = e => {
+     e.preventDefault();
      $('modalTitle').textContent = p[2];
      $('modalCategory').textContent = p[1];
      $('modalBody').textContent = p[4];
-     modal.classList.add('open') };
+     modal.classList.add('open')
+    };
     grid.appendChild(a);
    });
    document.querySelectorAll('.filter').forEach(b => b.onclick = () => {
